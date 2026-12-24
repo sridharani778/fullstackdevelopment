@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navigation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="lion.jpg">
+</head>   
+ <nav class="navbar">
+        <a href="#"class="logo"> YOUR LOGO</a>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <div class="logout">
+            <li><a href="logout.html">logout</a></li>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+    <script>
+        const hamburger=document.getElementById("hamburger");
+        const navlinks=document.getElementById("nav-links");
+        hamburger.addEventListener('click',()=>{
+            navlinks.classList.toggle("active"); 
+        });
+        const navItems=document.querySelectorAll('.nav-links a');
+        navItems.forEach(item=>{
+            item.addEventListener('click',()=>{
+                navlinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
