@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+}
+.navbar{
+    background-color:aqua;
+    display: flex;
+    padding: 1rem 2rem;
+    align-items: center;
+    position: absolute;
+    justify-content: center;
+    height: 100%;
+    width: 13%;
+}   
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+    color: black;
+    text-decoration:none;
+    flex-direction: column;
+    align-content: flex-start;
+    top: 20px;
+    left: 30px;
+    position: absolute;
+    
+}
+.logout{
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    justify-content: center;
+    bottom:35px;
+    position: absolute;
+}
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+}
+.nav-links a{
+    color: black;
+    padding: 0.5rem 1rem;
+    text-decoration:none;
+    border-radius:4px;
+    transition: background-color 0.3s ease;
+    border-bottom: 2px solid black;
+}
+.nav-links a:hover{
+    background-color:brown;
+
+}
+.hamburger{
+    display:none;
+    flex-direction: column;
+    cursor: pointer;
+    gap:5px;
+    position: absolute;
+    bottom: 35px;
+}
+.hamburger span{
+    height:3px;
+    width:25px;
+    background-color:black;
+    transition:0.3s;
+
+}
+@media screen and (max-width: 600px){
+    .nav-links{
+        display: none;
+        position:absolute;
+        top: 70px;
+        left:0;
+        width:100%;
+        background-color:brown;
+        padding:1rem;
+        
+    }
+    .nav-links.active{
+        display: flex;
+    }
+    .hamburger{
+        display:flex;
+        cursor: pointer;
+    }
+
+}
+
