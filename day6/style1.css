@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Slideshow Container */
+.slideshow-container {
+    position: relative;
+    width: 800px;
+    height: 400px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* Slideshow */
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    animation: slideAnimation 9s infinite;
+}
+
+/* Slide Image */
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Keyframes for Slideshow */
+@keyframes slideAnimation {
+    0% {
+        opacity: 1;
+    }
+
+    33.33% {
+        opacity: 0;
+    }
+
+    66.66% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Timing Each Slide */
+.slide:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.slide:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.slide:nth-child(3) {
+    animation-delay: 6s;
+}
+
+/* Transition Button */
+.animated-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+
+    transition: background-color 0.4s ease,
+                transform 0.3s ease;
+}
+
+/* Button Hover Effect */
+.animated-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+}
+
+/* Moving Box Animation */
+.moving-box {
+    width: 100px;
+    height: 100px;
+    background-color: #38a745;
+    margin: 60px auto;
+    border-radius: 10px;
+
+    animation: moveRight 3s infinite alternate ease-in-out;
+}
+
+/* Keyframes for Moving Box */
+@keyframes moveRight {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(200px);
+    }
+}
