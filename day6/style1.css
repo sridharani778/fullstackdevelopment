@@ -11,70 +11,7 @@ body {
     text-align: center;
 }
 
-/* Title */
-h1 {
-    margin-bottom: 20px;
-    color: #333;
-}
 
-/* Slideshow Container */
-.slideshow-container {
-    position: relative;
-    width: 800px;
-    height: 400px;
-    margin: 0 auto;
-    overflow: hidden;
-    border-radius: 10px;
-}
-
-/* Slideshow */
-.slide {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    opacity: 0;
-    animation: slideAnimation 9s infinite;
-}
-
-/* Slide Image */
-.slide img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-/* Keyframes for Slideshow */
-@keyframes slideAnimation {
-    0% {
-        opacity: 1;
-    }
-
-    33.33% {
-        opacity: 0;
-    }
-
-    66.66% {
-        opacity: 1;
-    }
-
-    100% {
-        opacity: 1;
-    }
-}
-
-/* Timing Each Slide */
-.slide:nth-child(1) {
-    animation-delay: 0s;
-}
-
-.slide:nth-child(2) {
-    animation-delay: 3s;
-}
-
-.slide:nth-child(3) {
-    animation-delay: 6s;
-}
 
 /* Transition Button */
 .animated-button {
